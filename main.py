@@ -1,0 +1,23 @@
+# Requirements:
+# Create a Python program using Nested If.
+# 1.	Ask customer name.
+# 2.	Ask electricity units consumed.
+# 3.	If units are less than or equal to 100:
+# o	If units are greater than 0, print Low Usage.
+# o	Otherwise print Invalid Units.
+# 4.	If units are greater than 100:
+# 	Print High Usage.
+
+customer_name = input("Enter customer name: ")
+electricity = int(input("Enter electricity consumption: "))
+
+if electricity <= 100:
+    if electricity > 0:
+        print(customer_name, "Low Usage")
+    else:
+        print("Invalid Units")
+else:
+    print(customer_name, "High Usage")
+
+
+
